@@ -1,4 +1,4 @@
-import{E as e,T as t,a as n,c as r,d as i,i as a,l as o,n as s,o as c,p as l,s as u,t as d,u as f,w as p}from"./common-BkHPLlxf.js";import{t as m}from"./scroll-Di9XRUOA.js";var h=`attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}`,g=`precision highp float;uniform sampler2D t;uniform vec2 r,im,m,fo;uniform float z,c,k,pr;uniform vec3 ink;uniform vec2 lv;
+import{E as e,T as t,a as n,c as r,d as i,i as a,l as o,n as s,o as c,p as l,s as u,t as d,u as f,w as p}from"./common-B_58hcwB.js";import{t as m}from"./scroll-Jukt2Uce.js";var h=`attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}`,g=`precision highp float;uniform sampler2D t;uniform vec2 r,im,m,fo;uniform float z,c,k,pr;uniform vec3 ink;uniform vec2 lv;
 void main(){vec2 f=vec2(gl_FragCoord.x,r.y-gl_FragCoord.y);float a=.538;mat2 R=mat2(cos(a),-sin(a),sin(a),cos(a));
 float cov=0.;vec2 g=R*f/c;for(int i=-1;i<2;i++)for(int j=-1;j<2;j++){vec2 id=floor(g)+.5+vec2(float(i),float(j));vec2 ce=id*c*R;
 float s=max(r.x/im.x,r.y/im.y)*z;vec2 uv=(ce-r*.5)/(im*s)+fo;float l=texture2D(t,uv).r;l=smoothstep(lv.x,lv.y,l);
